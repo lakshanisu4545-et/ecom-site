@@ -1,0 +1,1 @@
+export default function Marketing() { return <div className="container"><h1>Marketing</h1></div>; }

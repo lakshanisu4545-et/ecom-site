@@ -1,0 +1,1 @@
+export default function AddressForm() { return <form><input placeholder="Address" /></form>; }

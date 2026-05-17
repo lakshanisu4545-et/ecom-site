@@ -1,0 +1,1 @@
+export default function HeroBanner() { return <section className="container card"><div style={{padding: "4rem 2rem", textAlign: "center"}}><h1>Welcome to our Store</h1><button className="btn-primary">Shop Now</button></div></section>; }

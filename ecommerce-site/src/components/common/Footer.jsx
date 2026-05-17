@@ -1,0 +1,1 @@
+export default function Footer() { return <footer className="container"><p>&copy; 2026 Store</p></footer>; }

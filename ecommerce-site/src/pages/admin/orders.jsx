@@ -1,0 +1,1 @@
+export default function AdminOrders() { return <div className="container"><h1>Manage Orders</h1></div>; }

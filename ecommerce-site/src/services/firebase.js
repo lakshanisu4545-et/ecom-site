@@ -1,0 +1,1 @@
+export const db = {}; // TODO: Initialize Firebase

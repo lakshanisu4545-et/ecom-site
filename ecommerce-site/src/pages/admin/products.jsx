@@ -1,0 +1,1 @@
+export default function AdminProducts() { return <div className="container"><h1>Manage Products</h1></div>; }

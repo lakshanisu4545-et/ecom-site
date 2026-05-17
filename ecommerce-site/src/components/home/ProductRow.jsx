@@ -1,0 +1,1 @@
+export default function ProductRow({ title }) { return <section className="container"><h3>{title}</h3><div className="grid-cols-4"><div className="card">Product</div></div></section>; }

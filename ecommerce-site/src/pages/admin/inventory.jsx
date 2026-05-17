@@ -1,0 +1,1 @@
+export default function Inventory() { return <div className="container"><h1>Inventory</h1></div>; }

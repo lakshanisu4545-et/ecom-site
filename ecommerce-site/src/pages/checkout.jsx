@@ -1,0 +1,1 @@
+import Header from "@/components/common/Header"; import Footer from "@/components/common/Footer"; import AddressForm from "@/components/checkout/AddressForm"; import Payment from "@/components/checkout/Payment"; export default function Checkout() { return (<div><Header/><main className="container"><AddressForm/><Payment/></main><Footer/></div>); }
